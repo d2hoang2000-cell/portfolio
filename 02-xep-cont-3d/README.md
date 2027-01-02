@@ -40,13 +40,9 @@ https://github.com/user-attachments/assets/7fcec241-829c-4b0e-b9de-fb024564a155
 
 ## 🔄 Quy trình vận hành (2 cấp chuẩn SolidWorks)
 
-```mermaid
-flowchart LR
-    A["1. Danh mục 2 cấp<br/>(Dòng hàng → Model)"] --> B["2. Thiết kế Pallet 3D<br/>(Dư an toàn ≥10 mm/chiều)"]
-    B --> C["3. Tự động chia Đa Cont<br/>(4 chiến lược tối ưu)"]
-    C --> D["4. Kiểm tra 3D thực tế<br/>(Trọng tâm CoG, Thứ tự xếp, Smart Gap)"]
-    D --> E["5. Bàn giao & Lưu trữ<br/>(Excel 3D + File .xepcont ổ chung)"]
-```
+| Bước 1 | Bước 2 | Bước 3 | Bước 4 | Bước 5 |
+| :---: | :---: | :---: | :---: | :---: |
+| **Danh mục 2 cấp**<br/>Dòng hàng → Model | **Thiết kế Pallet 3D**<br/>Dư an toàn ≥10 mm/chiều | **Chia Đa Container**<br/>Tối ưu 4 chiến lược (`40' + 20'`) | **Kiểm tra 3D**<br/>Trọng tâm CoG, Thứ tự xếp, Thước đo | **Bàn giao & Lưu trữ**<br/>Xuất Excel 3D & File `.xepcont` |
 
 ---
 
