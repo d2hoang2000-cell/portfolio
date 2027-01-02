@@ -18,7 +18,11 @@ video thứ tự xếp:
 </div>
 
 
-https://github.com/user-attachments/assets/7fcec241-829c-4b0e-b9de-fb024564a155
+
+
+https://github.com/user-attachments/assets/2b9e7eca-cbf6-4ec3-b78c-13973ae280bf
+
+
 
 
 
