@@ -13,7 +13,7 @@
 
 ![Giao diện Xếp Cont 3D — Đa Container, Thước đo & Thứ tự xếp](./images/screenshot_1798856021.png)
 
-**[▶ Xem Video Demo Thứ Tự Xếp Hàng Từng Bước (MP4)](./images/20270102_123632.mp4)**
+
 
 </div>
 
